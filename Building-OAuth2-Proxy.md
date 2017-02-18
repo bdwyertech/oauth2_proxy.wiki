@@ -9,6 +9,8 @@ go get -d -v .
 go build
 
 # Bundle for a Release
-mkdir oauth2_proxy-2.1.1.linux-amd64.go1.6.2
-tar czvf oauth2_proxy-2.1.1.linux-amd64.go1.6.2.tar.gz oauth2_proxy-2.1.1.linux-amd64.go1.6.2/
+reldir="oauth2_proxy-2.1.1.linux-amd64.go1.6.2"
+mkdir $reldir
+mv oauth2_proxy 
+tar czvf ${reldir}.tar.gz ${reldir}/
 ```

@@ -1,5 +1,11 @@
 # To build OAuth2 Proxy
 
+## Mac
+```bash
+# Fix GIT to allow redirects
+git config --global http.https://gopkg.in.followRedirects true
+```
+
 ## Ubuntu
 ```bash
 apt-get install golang

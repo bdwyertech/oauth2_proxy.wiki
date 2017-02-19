@@ -20,3 +20,10 @@ mkdir $reldir
 mv oauth2_proxy 
 tar czvf ${reldir}.tar.gz ${reldir}/
 ```
+
+## Custom Branches
+```bash
+cd $GOPATH/src/github.com/bitly/
+rm -rf oauth2_proxy
+ln -s ~/GIT/oauth2_proxy/ oauth2_proxy
+```

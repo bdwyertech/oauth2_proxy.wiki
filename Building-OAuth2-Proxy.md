@@ -17,7 +17,7 @@ go build
 # Bundle for a Release
 reldir="oauth2_proxy-2.1.1.linux-amd64.go1.6.2"
 mkdir $reldir
-mv oauth2_proxy 
+mv oauth2_proxy $reldir
 tar czvf ${reldir}.tar.gz ${reldir}/
 ```
 
